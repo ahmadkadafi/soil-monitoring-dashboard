@@ -42,7 +42,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
                 
                 <!-- Devices -->
                 <li class="nav-item mb-2">
-                    <a href="pages/devices.php" class="nav-link <?php echo $current_page == 'devices.php' ? 'active' : ''; ?>">
+                    <a href="devices.php" class="nav-link <?php echo $current_page == 'devices.php' ? 'active' : ''; ?>">
                         <div class="d-flex align-items-center">
                             <div class="menu-icon me-3">
                                 <i class="bi bi-cpu"></i>
